@@ -1,0 +1,56 @@
+<div class="flex flex-col space-y-6 mb-6">
+  <h2 class="text-2xl font-bold text-gray-900 mb-4">Customer Reviews</h2>
+
+  <div class="flex text-sm text-gray-600 items-center">
+    <p-rating
+      [(ngModel)]="reviewSummary.avgRating"
+      [stars]="5"
+      [readonly]="true"
+      class="mr-2"
+    ></p-rating>
+    <p>Based on {{ reviewSummary.totalReviews }} reviews</p>
+  </div>
+
+  <div class="flex flex-col space-y-4">
+    <div class="flex items-center gap-2">
+      <span class="text-sm font-semibold text-gray-900">5</span>
+      <p-rating [(ngModel)]="mockRating" [stars]="1" [readonly]="true"></p-rating>
+      <div class="grow">
+        <p-progressbar [value]="reviewSummary.percent5Star"></p-progressbar>
+      </div>
+      <span class="text-sm text-gray-600">{{ reviewSummary.percent5Star }}%</span>
+    </div>
+    <div class="flex items-center gap-2">
+      <span class="text-sm font-semibold text-gray-900">4</span>
+      <p-rating [(ngModel)]="mockRating" [stars]="1" [readonly]="true"></p-rating>
+      <div class="grow">
+        <p-progressbar [value]="reviewSummary.percent4Star"></p-progressbar>
+      </div>
+      <span class="text-sm text-gray-600">{{ reviewSummary.percent4Star }}%</span>
+    </div>
+    <div class="flex items-center gap-2">
+      <span class="text-sm font-semibold text-gray-900">3</span>
+      <p-rating [(ngModel)]="mockRating" [stars]="1" [readonly]="true"></p-rating>
+      <div class="grow">
+        <p-progressbar [value]="reviewSummary.percent3Star"></p-progressbar>
+      </div>
+      <span class="text-sm text-gray-600">{{ reviewSummary.percent3Star }}%</span>
+    </div>
+    <div class="flex items-center gap-2">
+      <span class="text-sm font-semibold text-gray-900">2</span>
+      <p-rating [(ngModel)]="mockRating" [stars]="1" [readonly]="true"></p-rating>
+      <div class="grow">
+        <p-progressbar [value]="reviewSummary.percent2Star"></p-progressbar>
+      </div>
+      <span class="text-sm text-gray-600">{{ reviewSummary.percent2Star }}%</span>
+    </div>
+    <div class="flex items-center gap-2">
+      <span class="text-sm font-semibold text-gray-900">1</span>
+      <p-rating [(ngModel)]="mockRating" [stars]="1" [readonly]="true"></p-rating>
+      <div class="grow">
+        <p-progressbar [value]="reviewSummary.percent1Star"></p-progressbar>
+      </div>
+      <span class="text-sm text-gray-600">{{ reviewSummary.percent1Star }}%</span>
+    </div>
+  </div>
+</div>

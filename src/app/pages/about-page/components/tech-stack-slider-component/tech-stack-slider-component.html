@@ -1,0 +1,10 @@
+<div class="w-full overflow-hidden py-2 bg-[#37353E]">
+  <div class="flex w-max gap-12" [ngClass]="{ 'animate-scroll-right': animationDirection === 'right', 'animate-scroll-left': animationDirection === 'left' }">
+    <div
+      *ngFor="let logo of repeatedLogos; let i = index"
+      class="h-8 w-8 flex items-center justify-center"
+    >
+      <img [src]="logo.src" [alt]="logo.alt" width="64" height="64" class="object-contain" />
+    </div>
+  </div>
+</div>

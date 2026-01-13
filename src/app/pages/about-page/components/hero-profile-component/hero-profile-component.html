@@ -1,0 +1,38 @@
+<div
+  class="flex flex-col lg:flex-row justify-center items-center gap-10 lg:gap-20 h-screen min-h-fit box-border relative"
+>
+  <div class="flex items-center relative rounded-full">
+    <img
+      id="profile-img"
+      src="images/myavatar.jpg"
+      alt="my profile picture"
+      class="rounded-full h-60 w-60 lg:h-[400px] lg:w-[400px] object-cover shadow-lg"
+    />
+  </div>
+
+  <div class="self-center text-center">
+    <p class="text-base font-semibold text-center text-zinc-600 dark:text-[#b5b5b5]">Hello, I'm</p>
+
+    <h1 class="text-6xl font-bold text-zinc-800 mt-1 mb-4 dark:text-white">Thanathat Pinthu</h1>
+
+    <p class="text-4xl font-semibold mb-4 text-zinc-600 dark:text-[#b5b5b5]">Com-Eng Student</p>
+
+    <p class="text-base mb-2 font-semibold text-zinc-600 dark:text-[#b5b5b5]">
+      Nickname: March | Birthday: 25 Dec 2003
+    </p>
+
+    <app-social-info-component />
+
+    <p class="text-4xl font-semibold mb-2 text-zinc-600 dark:text-[#b5b5b5]">
+      Coding is
+      <span class="relative text-[#BD53ED]"> Life </span>
+    </p>
+  </div>
+
+  <div class="absolute top-5 w-full overflow-x-hidden">
+    <app-tech-stack-slider-component animationDirection="right" />
+  </div>
+  <div class="absolute bottom-20 w-full overflow-x-hidden">
+    <app-tech-stack-slider-component animationDirection="left" />
+  </div>
+</div>

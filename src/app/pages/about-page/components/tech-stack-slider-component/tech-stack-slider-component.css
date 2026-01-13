@@ -1,0 +1,25 @@
+@keyframes scroll-to-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes scroll-to-right {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.animate-scroll-left {
+  animation: scroll-to-left 30s linear infinite;
+}
+
+.animate-scroll-right {
+  animation: scroll-to-right 30s linear infinite;
+}
